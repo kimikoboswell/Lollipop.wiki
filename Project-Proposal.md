@@ -1,25 +1,26 @@
 # Comparison of Police Mortalities to Police Killings: Which Group is Most Vulnerable?
-## Project: **Lollipop**
+### Project: **Lollipop**
 
-#### Autumn Rausch
-#### Kimiko Boswell
-#### Tung Netmaneesuk
+##### Autumn Rausch
+##### Kimiko Boswell
+##### Tung Netmaneesuk
 \
 Info-201: Technical Foundations of Informatics  
 The Information School  
 University of Washington  
 Autumn 2019  
 
-### Problem situation
+### Introduction
+##### Problem situation
 A widely discussed topic in the United States is the overwhelming amount of minorities, particularly blacks, who are victims of police violence. However, there is not a lot of data on police officers who are killed in the line of duty and whether there is a racial disparity amongst this group of people as well. The direct stakeholders are the victims of violence on both sides, their families, and the U.S. as a whole. The reality is that if the racial disparities between both groups of victims are the same, then there is a problem in the U.S.'s perceptions of minorities in general.
 
-### What is the problem?
+##### What is the problem?
 The problem is that there are disparities between races in police victims and police mortalities.
 
-### Why does it matter?
+##### Why does it matter?
 This topic is important because it is regarding the lives of minorities in the U.S. Whether they hold a position of authority, or are victims of police violence, it is important to determine the potential biases that exist in the U.S. and how those biases are given physical form through the deaths of others.
 
-### How will it be addressed?
+##### How will it be addressed?
 We will analyze both datasets and determine which groups were most vulnerable by age, race, and other factors. After finding the most vulnerable groups on both sides we will compare the results and see if there is a commonality in the vulnerable groups and determine what if bias against a certain group exists on both sides.
 
 ### Research questions
