@@ -39,11 +39,11 @@ Observations: 468
 Attributes: 34
 https://github.com/fivethirtyeight/data/blob/master/police-killings/police_killings.csv
 
-Data Set #2: Police Deaths analyzes select attributes if those who killed the police. This may be a perfect match to our question and it will work with the first data set we found as well. It is a good data set to work with because it includes a wide range of information. 
+Data Set #2: 
+- Police Deaths analyzes select attributes if those who killed the police. This may be a perfect match to our question and it will work with the first data set we found as well. It is a good data set to work with because it includes a wide range of information. 
 Observations: 4
 Attributes: 2360
-
-- Police deaths analyzes 
+https://github.com/fivethirtyeight/data/blob/master/police-deaths/all_data.csv
 
 
 # Info visualizations
