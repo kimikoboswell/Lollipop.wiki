@@ -44,7 +44,6 @@ https://github.com/washingtonpost/data-police-shootings/blob/master/fatal-police
 ![image describing risk of being killed by police, per 100,000, based on race and gender](images/killings.jpg)  
 *Figure 1.* Lifetime risk of being killed by the police in the United States based on race–ethnicity and gender per 100,000. "Dashes indicate 90% posterior predictive uncertainty intervals. Life tables were calculated using model-based simulations from 2013 to 2018 Fatal Encounters data and 2017 National Vital Statistics System data." [3]   
 
-![screenshot image displaying police killings for the year 2018](Lollipop/data/MapViolence.png)
 ### Team Coordination
 (a) Weekly Time Meeting: Sunday(7p.m. - 9p.m.)  
 (b) Individual Goals and Roles: We all hope to find a common topic that interests us while finding new information about a current problematic topic. Throughout the project we will evenly disperse the work to make sure the workload is not too heavily done on one person.  
