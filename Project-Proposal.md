@@ -1,4 +1,4 @@
-# Comparison of Police Mortalities to Police Killings: Which Group is Most Vulnerable?
+# Analysis of Killins by Police in the U.S: What are the Racial Disparities and Which Region Has the Most?
 ### Project: **Lollipop**
 
 ##### Autumn Rausch
