@@ -1,4 +1,4 @@
-# Analysis of Killins by Police in the U.S: What are the Racial Disparities and Which Region Has the Most?
+# Analysis of Killings by Police in the U.S: What are the Racial Disparities and Which Region Has the Most?
 ### Project: **Lollipop**
 
 ##### Autumn Rausch
