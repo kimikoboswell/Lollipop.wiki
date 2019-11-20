@@ -27,13 +27,31 @@ We will analyze both datasets and sort the shootings according to factors such a
 3. Which region has the highest amount of shootings?
 4. Which region has the highest amount of shootings per race?
 
-###Information Visualizations
+### Information Visualizations
 
-###Technical Description of Shiny Application
+### Technical Description of Shiny Application
 
-####Conclusion
+#### Conclusion
+This project gave us an opportunity to work on our coding and teamwork skills. With that said, it definetly had it's up and downs.
+##### Strengths
 
-###Appendix 1
+ * We were able to divide tasks based on what each of us was good on. Tung was very helpful with visualization creation. Autumn worked extensively to create a functioning website. Kimiko went through and filled in the back end of the report, as well as update the proposal to reflect our current project.
+ * Despite having very different schedules, we all managed to meet and finish our assigned tasks.
+
+##### Weaknesses
+
+ * Our original dataset and thesis were faulty and we had to play a game of catch up, trying to find a new dataset.
+ * We all had different schedules, and it was hard to find times were we could all meet.
+ * Creating a substantial visualization was hard because we were missing information to make the type of visualization we wanted to make at first.
+
+##### Lessons
+
+ We learned quite a bit from doing this project. We learned how data can be hard to manipulate, and how it is important to find datasets that fit our overall plan. We also learned the importance of communicating when merging, especially if on the same branch. Finally, we learned the importance of consistent communication to make sure everyone is getting their part done and that no question remains unasked.
+
+##### Future Work
+ There is a lot of potential for our work to be used in the future by us or by someone else. We simply highlighted aspects of Police Brutality within the U.S. for one year. Someone could analyze it for multiple years and maybe pull a conclusion about the fluctuation in police brutality rates. They could then take it a step further by adding the real-world context to explain the fluctuations in police shootings.
+
+### Appendix 2
 
 **Autumn Rausch**
 
@@ -51,9 +69,27 @@ Senior studying International Studies, Immigration, and Informatics
 
 Junior studying Psychology
 
-###Appendix 2
+### Breakdown of Data Table
 
-###Appendix 3
+
+| Column Name             | Description                                                                                  | Data Type    | Measurement Type |
+|-------------------------|----------------------------------------------------------------------------------------------|--------------|------------------|
+| name                    | This column contains victim's name                                                           | Text         | qualitative      |
+| date                    | This column contains the date which the victim died                                          | Date         | quantitative     |
+| manner_of_death         | This column briefly explains how the victim died                                             | Text         | qualitative      |
+| armed                   | This column states whether the victim was armed and with what                                | Text         | qualitative      |
+| age                     | This column contains the victim's age                                                        | Numeric      | quantitative     |
+| gender                  | This column contains the gender of the victim                                                | Logical      | qualitative      |
+| race                    | This column contains the race of the victim                                                  | Logical      | qualitative      |
+| city                    | This column contains the city where the victim was killed                                    | Text         | qualitative      |
+| state                   | This column contains the state where the victim was killed                                   | Text         | qualitative      |
+| signs_of_mental_illness | This column explains whether the victim had a mental illness                                 | Logical      | qualitative      |
+| threat_level            | This column explains the threat that the victim gave                                         | Text         | qualitative      |
+| flee                    | This column describes whether the victim was fleeing or not and how                          | Logical/Text | qualitative      |
+| body_camera             | This column answers whether a body camera was present on the cop at the time of the shooting | Logical      | qualitative      |
+### Appendix 3
+In regards to Envisioning Cards, we mainly used the envisioning cards in creating questions to consider in our work.
+For example, the **Generational Ripple** helped us to think of the impact our work could have on future generations. It could make police more aware of their actions and potential biases when starting their careers. It could help policymakers understand that there is a necessity to address police violence. The **Direct Stakeholders** and **Indirect Stakeholders**  helped us to identify who is involved in this issue, and who is affected by this topic the most. The **Consider Children** was a fresh reminder of the real-life implications of our actions and how sensitive this data is. If a seven-year-old were interacting with this data, how do we even begin to explain what they are seeing in a way that isn't too traumatizing for them?
 
 ### References  
 [1] Flowers, A. (2015). *Police Killings.* Retrieved from https://github.com/fivethirtyeight/data/blob/master/police-killings/police_killings.csv  
