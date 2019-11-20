@@ -1,4 +1,4 @@
-# Analysis of Killings by Police in the U.S: What are the Racial Disparities and Which Region Has the Most?
+## Analysis of Killings by Police in the U.S: What are the Racial Disparities and Which Region Has the Most?
 ### Project: **Lollipop**
 
 ##### Autumn Rausch
@@ -28,18 +28,31 @@ We will analyze both datasets and sort the shootings according to factors such a
 4. Which region has the highest amount of shootings per race?
 
 ###Information Visualizations
+
 ###Technical Description of Shiny Application
+
 ####Conclusion
+
 ###Appendix 1
+
 **Autumn Rausch**
+
 Freshman studyingInformatics, and Criminology
+
 From this project, I realized one of the numerous observations. The first is, there are more unarmed police killings than I ever thought imaginable. The second is the race disparity is quite large. Police brutality is a serious issue that has even more serious outcomes. The most satisfactory part of the project was seeing all of our current ideas come to life through shiny. One of the most unsatisfactory run-ins was a simple grammatical error throwing off the whole page of code created. For the future this project opened a gateway to creativity. With every new task, we grow as creators, inventors, and coders.
+
 **Kimiko Boswell**
+
 Senior studying International Studies, Immigration, and Informatics
+
  After doing this assignment, I learned how to effectively create a website using shiny and utilize datasources to come to conclusions. I was really frustrated with the merging process, but it felt so satisfying when the website worked and I got to see all the hard work me and especially my teammates put in. In regards to the data, I was surprised by the outcome of our question. To see such a large amount of police violence in my home state (California) was very alarming. Although I understand that there are more police forces and residents in California in most states, I still think it is saddening to see such a presence of police violence in that area."),
+
 **Tung Netmaneesuk**
+
 Junior studying Psychology
+
 ###Appendix 2
+
 ###Appendix 3
 
 ### References  
