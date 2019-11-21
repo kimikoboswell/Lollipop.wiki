@@ -31,7 +31,7 @@ We will analyze both datasets and sort the shootings according to factors such a
 
 ### Technical Description of Shiny Application
 
-#### Conclusion
+### Conclusion
 This project gave us an opportunity to work on our coding and teamwork skills. With that said, it definetly had it's up and downs.
 ##### Strengths
 
@@ -63,12 +63,13 @@ From this project, I realized one of the numerous observations. The first is, th
 
 Senior studying International Studies, Immigration, and Informatics
 
- After doing this assignment, I learned how to effectively create a website using shiny and utilize datasources to come to conclusions. I was really frustrated with the merging process, but it felt so satisfying when the website worked and I got to see all the hard work me and especially my teammates put in. In regards to the data, I was surprised by the outcome of our question. To see such a large amount of police violence in my home state (California) was very alarming. Although I understand that there are more police forces and residents in California in most states, I still think it is saddening to see such a presence of police violence in that area."),
+After doing this assignment, I learned how to effectively create a website using shiny and utilize datasources to come to conclusions. I was really frustrated with the merging process, but it felt so satisfying when the website worked and I got to see all the hard work me and especially my teammates put in. In regards to the data, I was surprised by the outcome of our question. To see such a large amount of police violence in my home state (California) was very alarming. Although I understand that there are more police forces and residents in California in most states, I still think it is saddening to see such a presence of police violence in that area."),
 
 **Tung Netmaneesuk**
 
 Junior studying Psychology
 
+This project has shown me the surprising amount of police shootings in each state. However, if compared to the proportion of the population, I believe the size of visualizations data has shown could be in reverse. The lack of complete data sets and data verification has thrown me off of my plan several times. Fortunately, there are other resources/packages that I could incorporate into making the data more complete and usable. I find the visualizations to be very pleasing when it finally works. In the future, I wish to find more data sets such as population by race, age, gender for each state, region, and country. With all those information, we could visualize more accurate visualizations of incidents and answer better to our research questions. Having participated in this project, I have learned so much more in structuring the code as a coder, as well as debugging the language that does not have quite an explicit debugger like others. As a creator, I learned of many other data sets that I could combine with the current one to form a larger database of visualizations for all relevant information.
 ### Breakdown of Data Table
 
 
