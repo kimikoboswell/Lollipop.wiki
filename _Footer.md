@@ -37,7 +37,7 @@ We built the Shiny app utilizing R studio. We created individual pages by assign
 This project gave us an opportunity to work on our coding and teamwork skills. With that said, it definitely had it's up and downs.
 ##### Strengths
 
- * We were able to divide tasks based on what each of us was good on. Tung was very helpful with visualization creation. Autumn worked extensively to create a functioning website. Kimiko went through and filled in the back end of the report, as well as update the proposal to reflect our current project.
+ * We were able to divide tasks based on what each of us was good on. Tung was very helpful with visualization creation. Autumn worked extensively to create a functioning website. Kimiko went through and filled in the back end of the report, as well as update the proposal and wrote the technical report.
  * Despite having very different schedules, we all managed to meet and finish our assigned tasks.
 
 ##### Weaknesses
