@@ -31,10 +31,10 @@ We will analyze both datasets and sort the shootings according to factors such a
 
 Each data in the data set of police shootings is categorized into state or region based on where the shooting occurred. In order to display the amount of death per race, grouped bar chart is selected to visualize each region on the x-axis while each group contains all races with legend showing colors associated to each race. However, the amount of shootings per region is better displayed with map visualization. Therefore, map is selected to display amount of death in each state/region with the size of circle indicating how vastly affected each state/region is. Each circle is accompanied with labels displaying text information for easier and clearer understanding of each factor.
 
-![Bar graph grouped into 4 groups according to regions in the US. The graph displays amount of death for each race at the violence of police shootings](images/graph.jpg)
+![Bar graph grouped into 4 groups according to regions in the US. The graph displays amount of death for each race at the violence of police shootings](images/graph.jpg)  
 *Figure 1.* The graph above shows amount of people deaths at the gun violence by police officers according to their race. The bar graphs are grouped into 4 groups by the region where the shooting happened.
 
-![Map of the US displaying amount of death occurred in each state. The amount of death depicts the size of each circle](images/map.jpg)
+![Map of the US displaying amount of death occurred in each state. The amount of death depicts the size of each circle](images/map.jpg)  
 *Figure 2.* Amount of death in each state is displayed in the size of circle with the center in their own state. The size of each circle is determined by amount of deaths times by 1 mile.
 
 ### Technical Description of Shiny Application
