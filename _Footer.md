@@ -31,8 +31,10 @@ We will analyze both datasets and sort the shootings according to factors such a
 
 ### Technical Description of Shiny Application
 
+We built the Shiny app utilizing R studio. We created individual pages by assigning the panels to variables. After making each individual page, we used navbarPage() to create the website itself. We loaded our data as a .csv file. We utilized shiny, shinythemes, lubridate, dplyr, ggplot2, and colourpicker. We put the code in a ui.r file under our lollipop directory. Any data used went into a separate file called "data". The questions we ask in our website are "what is police brutality to you (the user)" and also what the breakdown of police shootings by race is. 
+
 ### Conclusion
-This project gave us an opportunity to work on our coding and teamwork skills. With that said, it definetly had it's up and downs.
+This project gave us an opportunity to work on our coding and teamwork skills. With that said, it definitely had it's up and downs.
 ##### Strengths
 
  * We were able to divide tasks based on what each of us was good on. Tung was very helpful with visualization creation. Autumn worked extensively to create a functioning website. Kimiko went through and filled in the back end of the report, as well as update the proposal to reflect our current project.
